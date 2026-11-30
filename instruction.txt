@@ -1,0 +1,220 @@
+# Project: Trainer Management Platform
+
+Develop a complete, responsive, and user-friendly **Trainer Management Platform** using the following technologies only:
+
+### 1. Technology Stack
+- **Backend:** Python with Flask
+- **Frontend:** HTML5, CSS3, Bootstrap 5
+- **Database:** SQLite
+- **Templating:** Jinja2
+- **Icons:** Bootstrap Icons
+
+**Important restrictions:**
+- Do not use React, Angular, Vue, or any other frontend framework.
+- Do not use Node.js.
+- Do not use Tailwind CSS.
+- Do not use JavaScript frameworks or libraries.
+- Use only HTML, CSS, Bootstrap, and basic vanilla JavaScript wherever necessary.
+- All backend operations must be implemented using Python and Flask.
+
+### 2. Project Overview
+Create a Trainer Management Platform that helps an organization efficiently manage trainers, their profiles, training schedules, assigned courses, attendance, and performance.
+
+The platform should provide a centralized dashboard where administrators can manage trainers and monitor their activities.
+
+### 3. Main Modules and Features
+
+**A. Admin Login and Authentication**
+- Secure admin login and logout.
+- Password hashing.
+- Session management.
+- Restrict administrative pages to authenticated users.
+
+**B. Dashboard**
+Create an attractive dashboard displaying:
+- Total number of trainers.
+- Active trainers.
+- Inactive trainers.
+- Total training sessions.
+- Upcoming training sessions.
+- Recent activities.
+- Trainer statistics.
+
+Use Bootstrap cards, tables, and charts only if necessary.
+
+**C. Trainer Management**
+Allow administrators to:
+- Add new trainers.
+- View all trainers.
+- Edit trainer information.
+- Delete trainer records.
+- Search trainers by name or ID.
+- Filter trainers by specialization and status.
+
+Each trainer profile should contain:
+- Trainer ID.
+- Full name.
+- Email address.
+- Phone number.
+- Qualification.
+- Specialization.
+- Years of experience.
+- Skills.
+- Date of joining.
+- Employment status.
+- Profile description.
+
+**D. Training Management**
+- Create training programs.
+- Assign trainers to training programs.
+- View training details.
+- Update training information.
+- Delete training programs.
+- Set training start and end dates.
+- Manage training duration and location.
+
+**E. Schedule Management**
+- Create and manage training schedules.
+- Assign trainers to specific sessions.
+- Display date, time, course name, and trainer.
+- View upcoming and completed sessions.
+- Prevent scheduling conflicts where possible.
+
+**F. Attendance Management**
+- Record trainer attendance.
+- Mark attendance as Present, Absent, or Leave.
+- View attendance history.
+- Calculate attendance percentages.
+- Filter attendance by trainer and date.
+
+**G. Reports**
+Generate reports for:
+- Trainer details.
+- Training sessions.
+- Trainer attendance.
+- Trainer performance.
+
+Provide options to filter reports and export them as CSV files.
+
+### 4. User Interface Requirements
+
+Design a modern, professional administrative dashboard.
+
+The interface should include:
+- Sidebar navigation.
+- Top navigation bar.
+- Dashboard cards.
+- Responsive tables.
+- Search bars.
+- Add and edit forms.
+- Confirmation messages.
+- Bootstrap modals where necessary.
+- Consistent colors, spacing, typography, and button styles.
+
+Use a clean professional color palette with navy blue, white, and light grey.
+
+The platform must be responsive and work on desktops, tablets, and mobile devices.
+
+### 5. Database Design
+
+Use SQLite and create the following database tables:
+
+1. Admin
+2. Trainers
+3. Training_Programs
+4. Training_Sessions
+5. Attendance
+
+Establish appropriate primary keys and foreign key relationships.
+
+Ensure that all CRUD operations work correctly and that data remains stored after restarting the application.
+
+### 6. Backend Requirements
+
+Use Flask to implement:
+- Application routing.
+- Login authentication.
+- Session handling.
+- Database connectivity.
+- CRUD operations.
+- Form validation.
+- Search and filtering.
+- Report generation.
+- Error handling.
+
+Organize the Python code properly and avoid placing the entire application in one function.
+
+### 7. Project Folder Structure
+
+Organize the project as follows:
+
+trainer_management/
+│
+├── app.py
+├── database.py
+├── models.py
+├── requirements.txt
+├── trainer.db
+│
+├── templates/
+│   ├── base.html
+│   ├── login.html
+│   ├── dashboard.html
+│   ├── trainers.html
+│   ├── add_trainer.html
+│   ├── edit_trainer.html
+│   ├── training.html
+│   ├── schedules.html
+│   ├── attendance.html
+│   └── reports.html
+│
+└── static/
+    ├── css/
+    │   └── style.css
+    ├── js/
+    │   └── script.js
+    └── images/
+
+### 8. Functional Requirements
+- Every navigation link must work.
+- All forms must submit correctly.
+- Add, view, update, and delete operations must function.
+- Data must be saved in the SQLite database.
+- Search and filter functionality must work.
+- Display success and error messages.
+- Validate user inputs.
+- Handle empty database records gracefully.
+- Do not use dummy buttons or non-functional features.
+
+### 9. Development Instructions
+
+Develop the project module by module.
+
+For every module:
+1. Provide complete Python code.
+2. Provide complete HTML templates.
+3. Provide the required CSS.
+4. Explain where each file should be created.
+5. Explain how the frontend connects to Flask routes.
+6. Explain database operations.
+7. Provide instructions to test the functionality.
+
+Do not skip code or provide incomplete snippets.
+
+Ensure all files are compatible with each other and that the application runs without errors.
+
+### 10. Final Deliverable
+
+Deliver a fully functional Trainer Management Platform with:
+- Working admin authentication.
+- Complete trainer management.
+- Training program management.
+- Schedule management.
+- Attendance tracking.
+- Reports.
+- SQLite database integration.
+- Professional and responsive UI.
+
+Provide the exact commands to install dependencies and run the application locally.
+
+**Final instruction:** Build this as a complete working web application, not just a UI prototype. Follow the specified technology stack strictly. Do not introduce any additional frontend frameworks or technologies.
